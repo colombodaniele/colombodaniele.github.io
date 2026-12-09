@@ -193,3 +193,11 @@
 - Files touched: _pages/about.md, _publications/2024-Colombo-Toni.md, files/SLIDES_COLOMBO_TONI_NBER_2026.pdf, PROJECT_LOG.md.
 - Commands/checks run + results: Rebuilt SLIDES_NBER_2026.tex with pdflatex, biber, and two pdflatex passes; generated a 110-page PDF and inspected the title and recent slide edits. MiKTeX wrote the PDF but returned exit code 1 because it could not write its external log. The downloaded SLIDES_LSE.pdf was an older 2025 LSE deck and was not used.
 - Follow-ups / TODOs: Push the website commit and confirm the live PDF and links.
+
+### 2026-12-09 17:32 +01:00 - Replace NBER slides with supplied PDF
+- What changed: Replaced files/SLIDES_COLOMBO_TONI_NBER_2026.pdf with the user-supplied Downloads/New Slides.pdf; the existing homepage and paper Slides links retain the conference-specific URL.
+- Why: Publish the final supplied deck rather than the locally rebuilt version.
+- Files touched: files/SLIDES_COLOMBO_TONI_NBER_2026.pdf, PROJECT_LOG.md.
+- Commands/checks run + results: Inspected the supplied PDF (110 pages; NBER Cambridge cover dated December 10, 2026); source and website-copy SHA-256 match at 0A66F453CE464CE1FF4EF61CB2756B99BF9B8DE12CFDD510155AD121D10A90E4. No site build run.
+- Follow-ups / TODOs: Push to GitHub and verify live PDF hash.
+
