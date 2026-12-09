@@ -16,7 +16,7 @@ citation_publication_date: "2025/04/10"
 citation_doi: "10.2139/ssrn.5237587"
 citation_pdf_url: "https://colombodaniele.github.io/files/COLOMBO_TONI_2024_Gas_Price_Shocks_and_the_Inflation_Surge.pdf"
 citation_abstract_html_url: "https://colombodaniele.github.io/paper/ColomboToni2025"
-slides_url: "https://colombodaniele.github.io/files/SLIDES_Gas_Price_Shocks_and_the_Inflation_Surge.pdf"
+slides_url: "https://colombodaniele.github.io/files/SLIDES_COLOMBO_TONI_NBER_2026.pdf"
 poster_url: "https://colombodaniele.github.io/files/POSTER_Gas_Prices_and_the_Macroeconomy.pdf"
 voxeu_url: "https://cepr.org/voxeu/columns/beyond-flows-how-natural-gas-supply-risk-fuels-inflation"
 resources:
@@ -26,7 +26,7 @@ resources:
     url: "https://ssrn.com/abstract=5237587"
     external: true
   - label: "Slides"
-    url: "https://colombodaniele.github.io/files/SLIDES_Gas_Price_Shocks_and_the_Inflation_Surge.pdf"
+    url: "https://colombodaniele.github.io/files/SLIDES_COLOMBO_TONI_NBER_2026.pdf"
   - label: "Poster"
     url: "https://colombodaniele.github.io/files/POSTER_Gas_Prices_and_the_Macroeconomy.pdf"
   - label: "VoxEU"

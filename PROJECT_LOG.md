@@ -186,3 +186,10 @@
 - Files touched: PROJECT_LOG.md.
 - Commands/checks run + results: `git push origin HEAD:master` succeeded; live paper page and Research card returned HTTP 200 with the new title and abstract; the persistent PDF URL returned HTTP 200 and SHA-256 5AA574A3CDBD0A60CBB0C9847FCA6C575C386CB8EE953F479FC0292A5461D927, matching the 119-page source PDF.
 - Follow-ups / TODOs: None for this publication.
+
+### 2026-12-09 17:24 +01:00 - Add NBER 2026 slides to website
+- What changed: Added the current NBER slide PDF, linked it from the homepage NBER update, and updated both Slides links on the gas-paper page. The older slide PDF remains available at its existing URL.
+- Why: Publish the current presentation under a conference-specific filename and keep the paper card and details page aligned.
+- Files touched: _pages/about.md, _publications/2024-Colombo-Toni.md, files/SLIDES_COLOMBO_TONI_NBER_2026.pdf, PROJECT_LOG.md.
+- Commands/checks run + results: Rebuilt SLIDES_NBER_2026.tex with pdflatex, biber, and two pdflatex passes; generated a 110-page PDF and inspected the title and recent slide edits. MiKTeX wrote the PDF but returned exit code 1 because it could not write its external log. The downloaded SLIDES_LSE.pdf was an older 2025 LSE deck and was not used.
+- Follow-ups / TODOs: Push the website commit and confirm the live PDF and links.
